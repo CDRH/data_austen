@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
-<TEI xml:id="ltr.001" xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xml:id="ltr.023" xmlns="http://www.tei-c.org/ns/1.0">
 
 <teiHeader>
 <fileDesc>
@@ -29,7 +29,7 @@
 <addrLine>University of Nebraska-Lincoln</addrLine>
 <addrLine>Lincoln, NE 68588-4100</addrLine>
 </address>
-    <idno type="project">ltr.001</idno>
+    <idno type="project">ltr.023</idno>
     
 <availability>
 <p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
@@ -77,7 +77,7 @@ the above.</p>
 
 </profileDesc>
 <revisionDesc>
-<change when="2026-09"><name sameAs="#hb"/> transcribed and encoded</change> 
+<change when="2026-11"><name sameAs="#hb"/> transcribed and encoded</change> 
     
 </revisionDesc>
 </teiHeader>
@@ -108,6 +108,32 @@ the above.</p>
     
     
     -->
+
+<pb facs="ltr.023.001"/>
+    <head>No. XXII.&#8212;Saturday, June 27, 1789.</head>
+    <head type="sub">Quicquid agunt Homines nostri Farrago Libelli <lb/>
+    Juvenal.</head>
+    <p>WHEN I am meditating in my elbow chair, and feel myself in want of a subject for these my weekly essays, I generally put on my hat; and whether I take a solitary walk in the fields, or mix in the <choice><orig>chearful</orig><reg>cheerful</reg></choice> haunts of men, I seldom return without starting a thought or springiag a character which answers my purpose. If the day is genial and warm I may often be found moralizing in Christ-church Meadows, in the manner of the ancient peripatetic philosophers; or <hi rend="italic">loitering</hi> on a bench in Magdalen-walk. But when the wind is cold, bleak, and easterly, I keep close to my apartment, and generally take a double dose of Mr. Philpot's panacea: But even this sovereigu soothing elixir, will sometimes fail to diffuse a <catchwords><choice><reg>genial</reg><orig>ge<lb/>
+    nial
+        
+<pb facs="ltr.023.002"/>
+    nial</orig></choice></catchwords> warmth, unless joined to the charms of company and coversation. When the demon <hi rend="italic">ennui</hi> is suffered to take possession of the mind, in vain will the tongue attempt the sprightly fally <!-- obsolete 18th century adjective, most likely meaning fall-y -->, or the pen the well turned period. To rescue myself from the clutches of this obtrusive demon, I found it necessary, the other day, to adjourn from my elbow chair to a favourite corner at King's Coffee-room; where I arrived in proper time to hear the important debates upon the late decisive victory gained by Mendoza. Every blow whether <hi rend="italic">fair</hi> or <hi rend="italic">foul</hi>, <hi rend="italic">flopped</hi> or <hi rend="italic">returned</hi>, was criticised and explained with due emphasis and inflection of body; and had I given my attention wholly to the conversation, I might have returned to my apartment a tolerate proficient in pugillistic science. But my readers will easily belicve, that such discussions, which are rapidly stamping a character of savage barbarity upon the nation, could have no charms for the Loiterer. I was, indeed, in danger of returning to my elbow chair, without having caught a single hint, that I could work up to the advantage of my readers. But as it sometimes happens in the common occurrences of life, that we shall suddenly make a considerable progress in our affairs, when we least expect it; so it fell out with me upon this occasion: for a circumstance occurred, which gave a sudden turn to my thoughts, and which, I flatter myself will add to the brilliancy of some of my future lucubrations. I had not sat long, before I felt myself wholly occupied in observing a very reverend and respectable gentleman, who appeared to be a total stranger to every person in the room, and, like myself, rather absorbed and engaged with the dignity of his own thoughts, than with the noise and clamour around him, or even with the news-paper which he held in his hand. I have since learned, that this gentleman who attracted so much of my notice, is the worthy father of an excellent man in this University. There was a certain unaffected dignity about him, which rivetted my attention: and just as the favourite topic began to subside, and the company had universally <catchwords><choice><reg>determined</reg><orig>deter<lb/>
+    mined
+            
+<pb facs="ltr.023.003"/>
+    mined</orig></choice></catchwords> that the papers did not contain another syllable worthy of notice; he suddenly put up his spectacles, and calling to pay for his coffee, apparently finished reading the following words, at the same time drawing in his breath in a manner which conveyed the idea of astonishment or surprise, <hi rend="italic">"upwards of forty thousand persons of both sexes</hi>," Good God (said he) what a state must the cities of London and Westminster be in!" Whether something of reciprocal regard had taken place betwixt us, or whether my appearance had made the same favourable impression on him which his had most undoubtedly done on me, I know not; but as he paid for his coffee and retired, he put the paper into my hand.</p>
+    <p>There was now a general <choice><orig>buz</orig><reg>buzz</reg></choice> through the room; and as each individual, imagining that some very singular paragraph had escaped his notice, seemed to wait for my opinion, I began very deliberately to scutinize every line in the paper, confident that I should discover something, that would account for what appeared to us all, so very mysterious. Whilst I was thus engaged, one of the company, a thin, emaciated young Fellow, with a ſallow and diseased countenance; and who, I now have reason to believe, was himself one of the <hi rend="italic">"forty thousand,"</hi> stepped forward and elucidated the mystery in a moment, by rapping out an oath, and swearing that the old prig had been meditating on the advertisement of "Leake's justly famous Pills."—It was even so, for those very words appeared in the centre of that advertisement, which created much mirth and many very ridiculous jokes amongst the youthful part of the company. As for myself, I immediately paid for my coffee, and following the stranger, pronounced aloud, what I am certain he had just smothered in his breast, O tempora! O mores!</p>
+    <p>I had now obtained what I came in search of, a hint for the Loiterer; and retiring again to my own apartment, I determined to take a retrospective view of the advertisements in a variety of news-papers, which are mostly passed over and <catchwords><choice><reg>totallyy</reg><orig>to<lb/>
+    tally
+        
+<pb facs="ltr.023.004"/>
+    tally</orig></choice></catchwords> </p>
+
+
+
+
+
+
 
 
 
