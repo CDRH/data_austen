@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
-<TEI xml:id="ltr.023" xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xml:id="ltr.001" xmlns="http://www.tei-c.org/ns/1.0">
 
 <teiHeader>
 <fileDesc>
@@ -29,7 +29,7 @@
 <addrLine>University of Nebraska-Lincoln</addrLine>
 <addrLine>Lincoln, NE 68588-4100</addrLine>
 </address>
-    <idno type="project">ltr.023</idno>
+    <idno type="project">ltr.001</idno>
     
 <availability>
 <p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
@@ -77,7 +77,7 @@ the above.</p>
 
 </profileDesc>
 <revisionDesc>
-<change when="2026-11"><name sameAs="#hb"/> transcribed and encoded</change> 
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
     
 </revisionDesc>
 </teiHeader>
@@ -109,38 +109,8 @@ the above.</p>
     
     -->
 
-<pb facs="ltr.023.001"/>
-    <head>No. XXII.&#8212;Saturday, June 27, 1789.</head>
-    <head type="sub">Quicquid agunt Homines nostri Farrago Libelli <lb/>
-    Juvenal.</head>
-    <p>WHEN I am meditating in my elbow chair, and feel myself in want of a subject for these my weekly essays, I generally put on my hat; and whether I take a solitary walk in the fields, or mix in the <choice><orig>chearful</orig><reg>cheerful</reg></choice> haunts of men, I seldom return without starting a thought or springiag a character which answers my purpose. If the day is genial and warm I may often be found moralizing in Christ-church Meadows, in the manner of the ancient peripatetic philosophers; or <hi rend="italic">loitering</hi> on a bench in Magdalen-walk. But when the wind is cold, bleak, and easterly, I keep close to my apartment, and generally take a double dose of Mr. Philpot's panacea: But even this sovereigu soothing elixir, will sometimes fail to diffuse a <catchwords><choice><reg>genial</reg><orig>ge<lb/>
-    nial
-        
-<pb facs="ltr.023.002"/>
-    nial</orig></choice></catchwords> warmth, unless joined to the charms of company and coversation. When the demon <hi rend="italic">ennui</hi> is suffered to take possession of the mind, in vain will the tongue attempt the sprightly fally <!-- obsolete 18th century adjective, most likely meaning fall-y -->, or the pen the well turned period. To rescue myself from the clutches of this obtrusive demon, I found it necessary, the other day, to adjourn from my elbow chair to a favourite corner at King's Coffee-room; where I arrived in proper time to hear the important debates upon the late decisive victory gained by Mendoza. Every blow whether <hi rend="italic">fair</hi> or <hi rend="italic">foul</hi>, <hi rend="italic">flopped</hi> or <hi rend="italic">returned</hi>, was criticised and explained with due emphasis and inflection of body; and had I given my attention wholly to the conversation, I might have returned to my apartment a tolerate proficient in pugillistic science. But my readers will easily belicve, that such discussions, which are rapidly stamping a character of savage barbarity upon the nation, could have no charms for the Loiterer. I was, indeed, in danger of returning to my elbow chair, without having caught a single hint, that I could work up to the advantage of my readers. But as it sometimes happens in the common occurrences of life, that we shall suddenly make a considerable progress in our affairs, when we least expect it; so it fell out with me upon this occasion: for a circumstance occurred, which gave a sudden turn to my thoughts, and which, I flatter myself will add to the brilliancy of some of my future lucubrations. I had not sat long, before I felt myself wholly occupied in observing a very reverend and respectable gentleman, who appeared to be a total stranger to every person in the room, and, like myself, rather absorbed and engaged with the dignity of his own thoughts, than with the noise and clamour around him, or even with the news-paper which he held in his hand. I have since learned, that this gentleman who attracted so much of my notice, is the worthy father of an excellent man in this University. There was a certain unaffected dignity about him, which rivetted my attention: and just as the favourite topic began to subside, and the company had universally <catchwords><choice><reg>determined</reg><orig>deter<lb/>
-    mined
-            
-<pb facs="ltr.023.003"/>
-    mined</orig></choice></catchwords> that the papers did not contain another syllable worthy of notice; he suddenly put up his spectacles, and calling to pay for his coffee, apparently finished reading the following words, at the same time drawing in his breath in a manner which conveyed the idea of astonishment or surprise, <hi rend="italic">"upwards of forty thousand persons of both sexes</hi>," Good God (said he) what a state must the cities of London and Westminster be in!" Whether something of reciprocal regard had taken place betwixt us, or whether my appearance had made the same favourable impression on him which his had most undoubtedly done on me, I know not; but as he paid for his coffee and retired, he put the paper into my hand.</p>
-    <p>There was now a general <choice><orig>buz</orig><reg>buzz</reg></choice> through the room; and as each individual, imagining that some very singular paragraph had escaped his notice, seemed to wait for my opinion, I began very deliberately to scutinize every line in the paper, confident that I should discover something, that would account for what appeared to us all, so very mysterious. Whilst I was thus engaged, one of the company, a thin, emaciated young Fellow, with a ſallow and diseased countenance; and who, I now have reason to believe, was himself one of the <hi rend="italic">"forty thousand,"</hi> stepped forward and elucidated the mystery in a moment, by rapping out an oath, and swearing that the old prig had been meditating on the advertisement of "Leake's justly famous Pills."—It was even so, for those very words appeared in the centre of that advertisement, which created much mirth and many very ridiculous jokes amongst the youthful part of the company. As for myself, I immediately paid for my coffee, and following the stranger, pronounced aloud, what I am certain he had just smothered in his breast, O tempora! O mores!</p>
-    <p>I had now obtained what I came in search of, a hint for the Loiterer; and retiring again to my own apartment, I determined to take a retrospective view of the advertisements in a variety of news-papers, which are mostly passed over and <catchwords><choice><reg>totallyy</reg><orig>to<lb/>
-    tally
-        
-<pb facs="ltr.023.004"/>
-    tally</orig></choice></catchwords> disregirded by literary men; notwithstanding they perhaps afford the best criteria of the manners, the taste, and the character of the age. Here 1 discovered how well founded was the assertion in my 13th Paper, "that learning to a certain degree was never so generally diffused as at the present period." I intend, very soon, to draw up proposals for printing by subscription a methodical arrangement of this flourishing and useful science, by which I am confident more fortunes have been made, than by all the sciences which are taught in the two Universities. At present I shall pass over the various wants of mankind, together with the pompous descriptions, the florid and luxuriant language of auctioneers, which is capable of conveying a pastry cottage into an elegant villa. Nor shall I dwell on a curious phenomenon, a poetical advertisement for the sale of perfumery and dressing of hair. But it is impossible with the same indifference to pass over the ingenious <choice><abbr type="editorial">Mr.——</abbr></choice>, who fells his wines "for the Ποδας ωχυς <!-- Ancient Greek saying approximately meaning swift-footed -->of ready money only, wines in which neither the eyes of Argus, nor the taste of Epicurus, can discover teh least sophistication."&#8212;One advertisement informs us, that chimney-pieces, another that candlesticks, are "fashioned according to architectonic models, and agreeable to the affecting chastity of the antique."&#8212;A third lets us know how much we are obliged to the legislature, "that he is now enabled to offer pomatum to the public agreeable to the commercial treaty." But the <hi rend="italic">Chinons a la Figaro</hi> altogether exceed my comprehension, and I believe I shall shortly take a journey to London, on purpose to render myself <choice><orig>compleatly</orig><reg>completely</reg></choice> master of them, and to procure a few specimens of the transparent <sic>têéte</sic> <!-- most likely a misspelling of tête  -->, which I barely mention now, but which will afford interesting matter for future investigation.&#8212;What lady, "who excites admiration on account of the superior charms that animate her complexion," can withstand an advertisement of the Palmyrene soap?&#8212;Every systematical old fellow that wishes to know the exact <lb/>
-    <catchwords>number
     
-<pb facs="ltr.023.005"/>    
-    number</catchwords> of yards which he walks in a day, will certainly furnish himself with "the pedometer, or way-wiser."&#8212;And I make no manner of doubt, buy that all the gentlemen sportsmen of the University will find it impossible to resist the persuasive nonsense and absurdity of "guns matchless for shooting; or twisted barrels, bored on an improved plan, that will always maintain their true velocity, and not let the <hi rend="italic">birds fly away after being shot</hi>, as they generally do with guns not properly bored; this method of boring guns will enable <hi rend="italic">every shooter</hi> to kill his bird, as they are sure of their mark at ninety yards, he bores any found barrel for two guineas, and makes them <hi rend="italic">much stronger</hi> than before." If we take this fellow's own word we must allow him, without a pun, to be the greatest <hi rend="italic">borer</hi> in the kingdom.</p>
-    <p>My readers can have no idea af whe multifarious amusement, which a course of reading of this kind will afford. They will find the <hi rend="italic">utile</hi>, the <hi rend="italic">dulce</hi>, the <hi rend="italic">turpe</hi>, all blended together into a curious medley. In a corner of the same paper, which contains the strenuous exertions of the supporters of the bill for the abolition of the slave trade, of Sir Joseph Andrews, Dr. Hawes, and the Humane Society, for the comfort and preservation of mankind—the diabolical assassin of the human species in  <choice><orig>embrio</orig><reg>embryo</reg></choice>, to the eternal disgrace of the police of Great Britain, is permitted to hold out an infamous temptation to the basest of murders: at the same time professing, that the strictest <hi rend="italic">delicacy</hi>, <hi rend="italic">honour</hi>, and <hi rend="italic">secrecy</hi>, will upon every occasion be observed.</p>
-    <p>But that I may not leave my readers with so horrid an idea dwelling on their minds, I will conclude, by observing, that however profligate the present age may appear to the "laudatores temporis acai,” there is scarcely a common news-paper, but what will inform us, that the true spirit of charity, both public and private, was never carried to so high a pitch as at this present time; nor in any country in a manner, that can in the most distant degree <lb/>
-    <catchwords>bear
     
-<pb facs="ltr.023.006"/>    
-    bear</catchwords> a comparison with our own. The multiplicity of charitable institutions renders it unnecessary to appeal to any particular instance for the support of this assertion. There is one, however, which in the course of this speculation, I have stumbled upon, which does so much honour to human nature, and which is so little known, and deserves so well to be transmitted to posterity in a better vehicle than a common news-paper, that I trust my readers will not only excuse but thank me for copying the advertisement entire.</p>
-    <p>"Raine's Hospital."<lb/>
-    Notice is herby given for the young women, who have been educated in Mr. Raine's Hosptial, to attend with certificates, from the several places wherein they have lived, of their good behaviour during their servitudes, and continuing unmarried, which are to be produced at the monthly meeting of the governors and trustees thereof, on Tuesday the 7th of April next, at ten in the forenoon, that six of them may be selected to draw lots on the first of May next, for the prize of 100l. as a marriage portion, pursuant to the will of the founder."</p>
-
 </div>
 </body>
 </text>
