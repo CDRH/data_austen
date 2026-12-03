@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.024" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.024</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.024.001"/>
+    <head>No. XXIII.&#8212;Saturday, July, 4, 1789.</head>
+    <head type="sub"><hi rend="italic">Magnus inter opes inops.</hi> Hor.</head>
+    <p><hi rend="italic">To the</hi> AUthor <hi rend="italic">of the</hi> Loiterer. <lb/>
+    Sir, <lb/>
+        I AM the youngest son of a country gentleman, who was so solicitous to preserve the credit and consequence of the family, that he determined not to embarrass his heir, by any unnecessary augmentation of the younger children's fortunes; and therefore left us nothing more at his death than the thousand pounds a-piece, to which we were entitled by my mother's marriage settlement.—At this period I was at Oxford, where I had been sent by my father in order to prepare myself for the church; a line for which I had little ability, and less inclination.—As I was. already of age, my brother soon after paid me my pittance, and was preparing to give me a great deal of good advice <hi rend="italic">gratis</hi>, but I saved him the trouble of preaching in vain, and went out of the room as soon as I had signed the receipt.—I had now <hi rend="italic">the world all before me</hi>, and might choose any profession I pleased; but after a deliberate search, could find none that exactly suited me. The church I had already taken a dislike to; the law was a fag, and I hated taking <choice><orig>physic</orig><reg>physics</reg></choice> myself too much to bear the thoughts of prescribing it to others. Besides it seemed to me extremely unjust, that I should de obliged to exert my talents for the good of society, while my elder brother enjoyed the luxury of doing nothing at all.—I therefore determined to be a gentleman. A profession every way suited to my genius, and to which there was only one objection, namely&#8212;that it required more capital than I was at present master of. From this dilemma I was relieved by an accident.&#8212;The son of a neighbour (very few years older than myself) about this time returned from the East-Indies, with one of those sudden fortunes, which never fail to draw upon their possessors the admiration of the vulgar, the envy of the weak, and the pity of the wise. As we had been formerly <lb/><catchwords><choice><reg>school-fellows</reg><orig>school
+    
+
+<pb facs="ltr.024.002"/>
+    school-fellows</orig></choice></catchwords>, and our families were still upon terms of great intimacy, I was one of the first who were invited to a magnificent villa, he had just purchased, on the banks of the Thames, where one fortnight spent amidst the luxury of fashionable dissipation, and the blaze of oriental grandeur, <choice><orig>compleatly</orig><reg>completely</reg></choice> turned my head, and determined me to waste no more time in this <hi rend="italic">dirty island</hi>, but to go at once to that country, where riches were so easily to be acquired. It was to no purpose, my friends attempted to oppose this resolution: it had so entirely taken possession of my mind, that it haunted my very dreams. Sometimes I found my self carried in an elegant palanquin, attended by a long train of blacks; and at others reclined at my ease on a rich <choice><orig>sopha</orig><reg>sofa</reg></choice>, while my careful slaves drove away the <choice><orig>musquitoes</orig><reg>mosquitoes</reg></choice> with their fans. I now settled the accounts with my <hi rend="italic">circars</hi>, now counted imaginary lacks, and admired the lustre of ideal diamonds.</p>
+    <p>In short, after a number of fruitless expostulations, my friends gave a reluctant consent, and soon after got me out in the capacity of writer in the Company's service. I must not forget to tell you, that from the moment I had made my determination, I wisely considered, that taking money to the Indies, was carrying coals to Newcaitle, and therefore did my best to get rid of my thousand pounds, in the few months I had to remain in England: which, partly from having a natural turn that way, and partly by the help of some good friends, I luckily effected: and when I embarked at Spithead, my whale fortune (after paying my passage) was within the compass of an hundred pounds.—I found on board the East-Indiaman several young men, who were going on the same errand with myself: some in the civil, and some in the military line, but all equally sure of making their fortunes: a circumstance which made our voyage extremely pleasant; for as we were alike young, enterprising, and thoughtless, we were soon on terms of the highest intimacy; communicated our schemes and hopes to each other, and parcelled <lb/>
+    <catchwords>out
+    
+<pb facs="ltr.024.003"/>    
+    out</catchwords> between us almost all the offices in Bengal. Nor did the eagerness of competition, or the jealousy of rivalship ever derange our plans, or interrupt our harmony; for though we were a numerous party, and each was sanguine in his particular expectations, yet we wisely considered that India was an extensive country and that probably there was money enough for us all. For my own part, I had never once considered how the fortune, I expected to make, was to be earned; that I thought it was time enough to know when I got there, nor 'till I arrived in India was I quite certain that diamonds were not to be found in the streets of Calcutta; or that the Ganges did not run, like the Pactolus, over golden sands.—At length, after an easy passage, which expectation had at last made tedious, we reached the place of our destination, and I entered on my new employment with the eager alacrity of a young man, <choice><orig>inchanted</orig><reg>enchanted</reg></choice> with novelty and elated with hope. But alas! my happiness was of short duration, and a very few months experience awakened me from the visionary dreams of sudden grandeur, and easily-acquired opulence, to the painful reality of unremitted attention, and uninteresting labour.—I now found that the rapid acquisition of wealth, so dazzling to the eyes of youth and inexperience was, comparatively speaking, the lot of but few; while the far greater part of those who ever returned home with any considerable fortunes, were content to make them after many years of severe toil and close application.—It was now, however, too late to go back. I was in India, and must do as they did in India. I therefore made up my mind as well as I could, and submitted to my fate with that species of content, which is rather the effect of despair than resignation. I will not take up your time, Mr. Loiterer, by a minute account of all the various hopes and fears, the alternate expectations and disappointments, which occurred in thirty years, spent amidst the toil of business, the pressure of anxiety, and the pangs of ill health; and will only say that I was thought a lucky man in being able to <lb/>
+    <catchwords>return
+    
+<pb facs="ltr.024.005"/>    
+    return</catchwords> to my native country at the age of fifty-three, with an emaciated form, a shattered constitution, and an hundred thousand pounds. My first care on my return home, after vititing my relations, was to look out for some eligible purchase in a healthy county, an agreeable neighbourhood, and at a proper distance from the metropolis. In a country, where the luxury of the great, and the opulence of the commercial, produce a continual change of property, such a purchase was not difficult to be found, and in a few months I took pössession of a noble mansion, situated in a well-wooded park, and surrounded by a valuable estate and extensive manor. I next furnished my house in the most expensive style of fashionable elegance, and after having <choice><orig>compleated</orig><reg>completed</reg></choice> my household, and arranged every thing to my mind, threw open my doors to my acquaintance and neighbours, and resolved to be very happy.—But alas! I had soon reason to think that the possession of even an hundred thousand pounds does not always insure happiness, and ten years experience have since fully convinced me, that the plague of acquiring riches is by no means compensated by the pleasure of spending them.—My first mortification came from a quarter, which I did not suspect, nor conld have provided against if I had. The mansion house and estate I had lately purchased had, it seems, been the patrimonial inheritance of a family long conspicuous for the soundness of their principles, and the strength of their liquor; and universally allowed to be the staunchest patriots, and the hardest drinkers in the county. Which said qualities had rendered their memories so justly dear to the neighbourhood, that when, in consequence of a contested election; the last heir was obliged to part with it, it was unanimously resolved to <choice><orig>shew</orig><reg>show</reg></choice> the purchaser as little respect as possible.—To have conciliated the good opinion, and acquired the confidence of men so justly prejudiced against all new-comers, would not have been an easy task for any one, but for me was totally impossible. For in political matters, I was at first <catchwords><choice><reg>entirely</reg><orig>en<lb/>
+    tirely
+            
+<pb facs="ltr.024.005"/>
+    tirely</orig></choice></catchwords> uninformed, and afterwards totally uninterested. and as the different <hi rend="italic">factions</hi>, or as they call them <hi rend="italic">interests</hi>, into which the county was divided, appeared to me equally violent, and equally wrong, I never could cordially join either, and was therefore considered as an enemy to both. Nor shall self-partiality restrain me from confessing that in other respects I was by no means qualified for a country life: for I was as bad a farmer as a politician; and though in the younger part of my life, I had been a tolerable keen sportsman, and rather a convivial companion, yet thirty years spent in a hot climate had rendered me too much an invalid, to brave either the cold of their morning, or the warmth of their evening parties. To these deficiencies therefore, and not to any want of candour in my neighbours, do I impute the small progress I have made in gaining their affections: for notwithstanding my most earnest and unremitting endeavours, it is with difficulty I can prevail on them to come and get drunk at my expence, above once in a twelvemouth; on which occasions they never fail to make me thorougly sensible of the honour conferred on me; and harangue with fluency and zeal on the insignificancy of upstart East Indians, when contrasted with the worth, dignity, and consequence of that greatest of all characters, An <hi rend="italic">old English country gentleman</hi>.—Nor have I better reason to be satisfied with the reception I have met with from my own family, for though they have never been sparing of their visits, but on the contrary often spend many months together in my house, apparently much to their satisfaction, yet I am sometimes led to suspect their attachment to my company does not arise from the purest motives. I should have told you before, Mr. Loiterer, that at my return home found my elder brothers surrounded by a numerous troop of tall boys and girls, every one of whom (besides a long train of cousins, who were all ready to claim kindred with me) I soon found I was to have the honour of providing for. For their fathers and mothers wisely considered they had done their <lb/>
+    <catchwords>duty
+    
+ <pb facs="ltr.024.006"/>   
+    duty</catchwords> in bringing into the world, and therefore gave themselves no sort of trouble about supporting them in it. It would indeed have been superfluous to save any thing for their children, as they had a rich uncle in the East-Indies, who would soon return with money enough for them all.&#8212;Various in consequence are the demands on me for this purpose, all so pressing that to deny is impossible. Sometimes an advowson, and at others a commission is to be purchased remarkably cheap. A second cousin wants only five hundred pounds to set him up in business.—Or one of my nieces has captivated a young man of family and fortune in the neighbourhood, whose friends will not consent unless an additional thousand is given down; and I have at this moment twenty letters by me, from people whom I never either saw or heard of, but who call themselves, perhaps not improperly, <hi rend="italic">distant</hi> relations, and implore me in the most earnest manner to prevent their disgracing the family by coming on the parish, or being thrown into prison.—Now, would all these near and dear relations content themselves with the run of my house for a few months in the year, or even an occasional hundred pounds or two now and then, by way of paying them for their company and their compliments, I should not much complain. But they have unfortunately taken it into their heads, that I am nothing more than their steward, and am accountable to them for every sixpence I lay out. The male part of the family therefore are continually giving me advice, as to the management of my farms and the regulation of my household. While my female cousins on their side, have good-naturedly undertaken to prevent me from ever marrying. And it would indeed be most gross injustice to them, not to own that their zeal and diligence in carrying this point are truly exemplary: for no female from the age of fourteen to fifty is suffered to come near my house; and if ever in my rides or walks, I pay the least attention to any of the young ladies in the neighborhood, or express the slightest approbation <lb/>
+    <catchwords>of
+    
+<pb facs="ltr.024.007"/>    
+    of</catchwords> their persons or manners, I am sure to be informed the next day, that she is either a coquette or a prude, either ill-tempered or weak, that her fortune is small or her birth low, and that gout or stone, evil or madness have been for generations hereditary in her family.—Thus, Sir, you see I have the happiness of enjoying at once the different disadvantages of opulence and poverty; for I am as little my own master as the meanest of my dependents, and have all the torment of managing a large estate, without the pleasure of spending it in the manner I like.—But I am now determined to beat it no longer, and address this letter to you, in hopes that my relations (some of whom take in your paper) may know my resolution and take here accordingly. And I do hereby give them to understand, that I will from henceforward be my own master, manage my own house, and see my own company;—that it they will comport themselves with respect and decency they shall always find a knife and fork laid for then at the side-table.—But if they give themselves any more airs, or in any respect misbehave, that I will turn their names out of my will, and their persons out of my house; marry a young wife, and have a family of children on purpose to spite them.<lb/>
+    &#8212;What can I say more?<lb/>
+    Your's, &amp;c. <lb/>
+    INDICUS.</p>
+    <p>C.</p>
+  
+</div>
+</body>
+</text>
+</TEI>
+
+
