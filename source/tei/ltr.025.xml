@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.025" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.025</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.025.001"/>
+    <head>No. XXIV.&#8212;Saturday, July 11, 1789l</head>
+    <head type="sub">Incredpieut Socii. Virgil.</head>
+    <p>HAVING in a late Paper given my readers some idea of the word <hi rend="italic">dash</hi>, I think it necessary, for the farther instruction of those who are not much acquainted with the University, to inform them, that the gentlemen who wish to arrive at celebrity, by dashing, may be divided into two classes; the noisy, and the silent. And this division I conceive to be perfectly descriptive of their peculiar excellencies, for on several points of the utmost consequence, such as lounging in the High-street, the length of their spurs, and the height of their capes, they perfectly agree; those of the first class, whatever is the topic of conversation, talk much, and loud; whilst the other yawn during the discussion of the most important subjects, seem totally unconcerned at the disquisition of the most refined genius, and totally unmoved by the flashes of the most brilliant wit: are silent amidst the mirth of conviviality, and talkative no where but in chapel; in short, a spirit of rowing characterizes the one, <hi rend="italic">apathy</hi> the other. One derive their reputation from saying a great deal, the other from saying nothing.</p>
+    <p>Dining the other day with my friend Will Sagely, my attention was very much engaged by a gentleman, whose manners and conversation declared him to be of the first order. He entertained us during dinner with a very animated account of a drinking party, which he had been in the evening before, which together with an Episode of his meeting the proctors in the evening, enabled him to engross the conversation till the cloth was removed. This topic was succeeded by the description of a bay gelding, which was in his own phrase as pretty a bit of blood as ever carried saddle. And by way of desert, he treated us with a full, true and particular account of his <catchwords><choice><reg>threatening</reg><orig>threat<lb/>
+    ening
+        
+<pb facs="ltr.025.002"/>
+    ening</orig></choice></catchwords> to horse-whip a tradesman, who had dared to remonstrate with him on his not discharging a bill&#8212;he concluded this subject with affirming, that all tradesmen should be resisted by gentlemen as scoundrels, and that he never knew one in his life who was not a complete <hi rend="italic">raff</hi>. To persons in the least acquainted with <hi rend="italic">dashers</hi>, it will be unnecessary to add, that he interlarded his discourſe with several of the most descriptive, and vigorous oaths, and was never so much engrossed by his conversation, as to let the bottle pass without filling a <hi rend="italic">bumper</hi>.—I stared first at him, and then at Sagely, who I observed frequently turn up his eyes during this continued discourse, and at last I thought darted an evident look of contempt on the gentlemen who made himself thus conspicuous.</p>
+    <p>Some engagement called him from us the moment he had drank his coffee, and he had scarce left the room when Sagely burst out with, "Lord bless his poor weak head! what a year's University knowledge can do for a young man! I remember this fellow sheepish and silent, I see him now impudent and loquacious; he has come on finely indeed! you would suppose, no doubt, from what he said concerning trade, that he was the descendant of a respectable family, who had kept themselves clear of every alliance, except with right honourables, for these many generations; but so far from it, I assure you his immediate ancestors were, and his nearest relations are tradesmen, and he is absolutely supported at the University by an old uncle, who may be seen every day, from eight in the morning, to eight in teh evening, weighing out cheese and butter, behind his counter in Newgate-street. I wish much (continued Will) to drop his acquaintance, but my uncle is the banker of his, and has desired me to <choice><orig>shew</orig><reg>show</reg></choice> him civilities.</p>
+    <p> When I got home I could not help reflecting on the information I had received from Sagely, and the only way could account for the behaviour of his acquaintance, was by supposing that on the <catchwords><choice><reg>subject</reg><orig>sub<lb/>
+    ject
+        
+<pb facs="ltr.025.003"/>
+    ject</orig></choice></catchwords> of trade, he had not spoken his real sentiments; but had expressed the contempt he manifested merely to support his character as a <hi rend="italic">dashing</hi> man, and gownsmen who do not <hi rend="italic">dash</hi>, as well as those who do, though they often are particularly spirited in abusing each other, not unfrequently join in the abuse of poor commerce.</p>
+    <p>I could forgive a man who was formed of finer clay, whose natural excellent abilities were refined and polished by the most consummate art. I could forgive such a man, if in the blaze of genius with which he was surrounded he should not be able accurately to distinguish the merit of tradesmen, and therefore should be accustomed to treat with disrespect, those who not by the superior vigour of intellect, but by the unremitted application of moderate faculties, arrive at wealth; but surely not all the abusers of trade to whom more particularly I address these remarks, can plead the privilege of superior genius, to sanction their contempt.</p>
+    <p>I conceive that the gentlemen who thus despise trade, are not culpable only, for improperly contemning a very respectable body of the community, but that their gratitude may be called in question, since these very <hi rend="italic">raffs</hi>, these contemptible tradesmen, have been to the University most munificent benefactors; the wealth industriously acquired, has been liberally bestowed, and more than one of our colleges derives its chief support from men whose former station in life is held in the most utter contempt by the objects of their bounty.</p>
+    <p>England is a trading nation, commerce is our distinguishing characteristic, a characteristic that has raised us to an enviable height of power, that has made us the most flourishing people, of the most flourishing quarter of the globe. Statesmen have perceived the utility of commerce, and wisely encouraged her endeavours, and those men who bring honour and respect to our country, are by the world in general considered in an honourable, and respectable point of view. They are welcomed as <catchwords><choice><reg>companions</reg><orig>compa<lb/>
+    nions
+        
+<pb facs="ltr.025.004"/>
+    nions</orig></choice></catchwords> </p>
+
+
+
+
+
+
+
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
