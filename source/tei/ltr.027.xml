@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.027" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.027</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.027.001"/>
+    <head>No. XXVI.&#8212;Saturday, July 25, 1789.</head>
+    <head type="sub"><hi rend="italic">Je rends au public ce qu'il m'a prêté.</hi>&#8212;<lb/>
+    La Bruyere.</head>
+    
+    <p>WHEN in composing a Loiterer, or in following any other studies, I have insensibly fallen into more intense thought than is congenial to my system, I find certain and immediate relief in the conversation of a few friends, whom many successive years have gradually placed at my side, and in whom commanding talents are so tempered by complying manners, that if at any time I feel more than ordinary self-complacency, it is when I reflect that I have I been able to draw round me such a circle: living in rivalship without enmity, and familiarity without distaste, we mutually derive from conversation assistance in study, and delight in relaxation.</p>
+    <p>Most of my readers of both sexes have also their little circles, in which they enjoy the satisfaction of talking end being talked to; and however they may be divided which affords most pleasure, there are few but will agree, that little can exist where they are precluded from both. I am inclined to believe that the most conversible are, if not the most happy, yet the least unhappy members of society: for grief, fear, and anxiety are abstracted and silent; but joy, hope, and contentment have an ear open to every tale, and a tongue ready to fill every pause.</p>
+    <p>Perrhaps the pleasure of conversation is often exclusive of any actual wit or sense contained in it: for who but has listened with pleasure to the bewitching nothings of a pretty woman, and thought her periods sufficiently rounded by a sweet and voluble utterance, and sufficiently pointed by a piercing eye?</p>
+    <p>But though conversation may be source of pleaſure, and rarely of pain, it not unfrequently wearies and offends by impertinence. In many <catchwords><choice><reg>instances</reg><orig>in<lb/>
+    stances
+        
+<pb facs="ltr.027.002"/>
+    stances</orig></choice></catchwords>, indeed, the company can stifle or promote a topic, silence or encourage a speaker, at will; but where superiority of age or fortune sanction prolixity or insipidity, the remedy is not always practicable, and if one man will expose himself, the rest must submit to look on. I shall therefore recall to my readers a few characters, which probably every one of them has met and condemned; in which he who is free from their errors may see his danger and avoid it, and he who has inadvertently fallen into them may perceive his folly, and reform. And it is certainly more desirable that a man should discover his own want of wisdom, than that others should be reduced to the necessity of informing him that he is a fool.</p>
+    <p>In the circles of men, few characters are more frequent than one who fastens on some stranger who happens to have visited or to reside in his neighbourhood, with whom he runs over a catalogue of names, and a a register of minute circumstances, unintelligible to others, and unimportant to himself. Enumerating every person with whom he has dined or danced, he details their concerns without interest, and characterizes them without discrimination. Unwearied in inquiries, not prompted by desire of rejoicing with the fortunate or condoling with the wretched, he listens to the relation of calamity without pain, of good fortune without pleasure. Whether the objects of his inquiry be sinking into poverty, or rising into wealth, whether sick, dying, or dead, he hears their story with the same vacant composure of muscle, the same complacent nod of apprehension. Happy is the company, when the fortunate lapse of a letter in the recollection of a name, or some confusion in ascertaining a particular day or place, suspends his volubility!</p>
+    <p>Equally frequent and wearisome is the man who is in the opposite extreme. As the conversation of the one is more copious than fluent, that of the other is more fluent than copious: the one bewilders himself among a thousand different persons and things, the other confines himself to a very few favourite <lb/>
+    <catchwords>topics.
+    
+<pb facs="ltr.027.003"/>    
+    topics.</catchwords> It is sometimes amusing to observe, with what. dexterity he conducts the discourse round to his darling subjects, and with what delight he expatiates on the well-known ground. I have an old and respectable acquaintance somewhat of this description; and when he falls into these harangues, he sometimes brings so lively to my recollection the place and time in which I first heard them, that I almost doubt whether all which, has intervened is not a dream, and half persuade myself that I am several years younger, and in quite a different part of the kingdom, than I aſterwards find I really am. But let me be just to his merits.&#8212;One sometimes is indisposed to talk or listen, yet neither affects silence or solitude: at such reasons, what hours of indescribable luxury have I passed in the <hi rend="italic">conversation</hi> of my friend!</p>
+    <p>Another leading personage is one who sits mute while the conversation continues general, and scarcely seems to exist till he has turned it against some unfortunate individual: unable to shine by his own light, he seeks relief in the darkness of another. One of this character is found in most small societies, and two or three in every common room. He may be easily distinguished: for when he enters the company and laughter subibdes, and a general silence of expectation and prehension prevails, till it appears who is to be singled out for the evening's persecution. When once the spirit of raillery is conjured up, every one becomes interested in fixing it in its circle, and the whole evening wastes away in the distresses of one man, and the ungenerous triumph of the rest: and while all are actuated by one liberal feeling and unite in one fruitless purpose, no mutual courtesies reſine the manners, no collision of sentiments strengthens the taste, no interchange of information enriches the mind.</p>
+    <p>But of all impertinents he is the most insufferable who talks from books "in great swaths."—He is positive in his assertions, because he believes he has read them; and angry if they are converted, <catchwords><choice><reg>because</reg><orig>be<lb/>
+    cause
+        
+<pb facs="ltr.027.004"/>
+    cause</orig></choice></catchwords> he has not a single idea by which he can maintain them. In what inextricable confusion have I seen such a man involve himself and all around him, by having turned over two leaves together, or overlooked a comma in a critical place. Such a character generally possesses a feeble intellect, which entirely tends under the weight of studies which, with violence to nature, he pertinaciously imposes on himself. You may track him through all the labyrinth of his reading by the thread of his conversation: his mind is a shallow stream, where every accession of rubbish appears above the surface.</p>
+    <p>Disgusted at the frequent recurrence of such characters among men, we fly to female circles: in women we persuade ourselves trifling will lose its insipidity, ignorance its arrogance, and mirth its licentiousness. A little experience teaches us that the conversable qualifications of both sexes are very equally poised.</p>
+    <p>In most companies we observe a lady who draws her chair close to one of her own sex, with whom the discusses all those important topics which transfer the burden of entertainment from the brain, which is susceptible of every exertion to the tongue, which is proof against all fatigue. While she thus breaks the current of conversation, she wonders at its want of fluency, and by the significant glances which he darts around her at every pause, silently reproves an inattention in the men which she seems studious to provoke. At length, she retires from the company, full of complaints of its insipidity, forgetting that to one who mixes not in the discourse, sense will often seem dull, and wit pointless; and that they who bring indifference. into society, will depart with disgust.</p>
+    <p>Another character equally frequent is one who, after the customary forms of salutation, addresses herself to none, and if any man address her, inclines to him with frigid composure of feature and averted eye. Not content to with-hold by her silence the contributions due from herself to the general fund of <lb/>
+    <catchwords>amusement,
+    
+<pb facs="ltr.027.005"/>    
+    amusement,</catchwords> by her prying looks and intent posture, 8 she becomes a restraint upon others. Not a compliment passes on one side, or an acknowledgment on the other, but that at her return home she details it to a maiden aunt or a younger sister, with a vivacity and volubility, an <hi rend="italic">hundreth</hi> par of which, seasonably exerted, would make her one of the most agreeable companions in the world.</p>
+    <p>But above all in folly is she, whom the weak of both sexes term a <hi rend="italic">sensible</hi> woman. To compliment her is an impeachment of her understanding; to argue with her, an insult to her charms. If a man contradict her, she openly affronts him; if he assent, she secretly despises him. She is fastidious to <choice><orig>shew</orig><reg>show</reg></choice> her judgment, and sarcastic to exercise her wit. If the company be gay, she is all gravity and reserve; if serious, all vivacity and levity: she is invariably careful never to join in the prevailing topic, at which she is ever disposed to sneer, as too superficial or too profound.—If a character of this description be of an age verging on thirty, and yet of the sisterhood of virgins (which not unfrequently happens) she becomes particularly troublesome to the men, whose company she avowedly affects, declaiming on the inanity of her own sex; a preference, for which the one feels little gratitude, and the other little concern.—Such a character is generally a very extensive and excursive reader. Her favourite volume is a thin folio, which takes up much room and contains little matter. One subject is not more <hi rend="italic">difficult</hi> to her than another, except as it employs a greater number of pages, and if a sentence be but fairly . printed, she seldom finds any <hi rend="italic">obscurity</hi>.—There is a very literary lady, esteemed a great ornament to our family, who often lays down Reid and Horsley, and runs over the Loiterer without the least remission of the wisdom which on these occasions she summons into her countenance. Under the pressure of most of the mortifications of life, I preserve a tolerable balance of temper; but I confess this circumstance <lb/>
+    <catchwords>sometimes
+    
+<pb facs="ltr.027.006"/>    
+    sometimes</catchwords> sways me entirely from my wonted equability.</p>
+    <p>But to return to my subject.&#8212;A thousand other improprieties might be pointed out, which ought to be avoided by all who wish to excel in conversation. One man cuts you short in the middle of your speech by contradiction; another, which is still more vexatious, by assent. One discountenances your brightest allies with provoking gravity; another has always laugh ready to approve your gravest remarks. Most of these errors may be considered as the effect of affectation: And perhaps one general maxim may be sufficient to direct us in conversation.&#8212;We may study to conceal our defects&#8212;let us leave our excellencies to display themselves.</p>
+    <p>F.</p>
+ 
+</div>
+</body>
+</text>
+</TEI>
+
+
