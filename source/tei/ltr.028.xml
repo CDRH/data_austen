@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.028" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.028</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.028.001"/>
+    <head>No. XXVII.&#8212;Saturday, August, August 1, 1789.</head>
+    <head type="sub">"<hi rend="italic">Give me a Son.</hi>" Gay.</head>
+    <p>WHEN I observe how universal this wish for children is, as well amongst those who have fortunes to bequeath as those who have their own bread to earn, I am not a little surprised at finding few or perhaps none who are considerate enough to recollect that the simple possession of offspring ought to be but half their care, and that how to manage them when obtained is a business of equal importance; since it is evident that they may prove plagues as well as blessings, and disgraces instead of ornaments. So frequently does it happen, that in the first ardour of embracing an heir, we totally forget the approaching duty of educating the boy; and so apt are we to imagine that after the immediate risques of childbirth are over, nothing more remains to be done, or to be endured; and that beauty of person, elegance of mind, and goodness of disposition are only <lb/>
+    <catchwords>to
+    
+<pb facs="ltr.028.002"/>    
+    to</catchwords> be wished for, and to be obtained. To awaken parents out of so fatal a lethargy has been the attempt of many zealous writers, who have variously employed their pens on the subject of education. To determine, indeed, the respective merits of these authors, would be difficult and tedious; but I must beg for indulgence, when I declare, that I think them all more zealous than successful, and more plausible than true; many of their directions being improper to be put into execution, and others imposible.</p>
+    <p>Now to convince the world in general that I am not too severe in this censure, I intend, this day, to lay before them the sketch, of a plan, in which the numerous errors of my predecessors are exposed, and the fatal consequences arising from them obviated by a very different mode of educating our youth; And though it will be a mere skeleton of what might be said on so fruitful a subject, still I hope that my readers will see enough in it to discover that not a single writer, from <hi rend="italic">Rousseau</hi> to <hi rend="italic">Mde De Genlis</hi>, knew either what young people ought to learn, or the manner in which they should be instructed.</p>
+    <p>I <hi rend="italic">could</hi> say much more in praise of me and mine, but modesty (which has always been my foible) forbids it, and I hurry to put my readers in possession of my plan, which I venture to affirm, will induce all the married part of them, to remove their sons from Winchester, Westminster, or Eton, and place them (with a salary of 200l. per ann.) under the direction of the <hi rend="italic">Loiterer</hi>.</p>
+    <p>I have already affirmed, that all those who have hitherto offered plans of education to the public have been totally wrong in the whole of their system. Nor should it appear wonderful if we find them erroneous in their directions, when it is evident that they were faulty in their principles.</p>
+    <p><hi rend="italic">Rousseau</hi>, for instance, recommends to us to adopt every method which may render boys strong, active, and hardy; and to this end, if I forget not, even advises, that we should suffer them to brave the heat <lb/>
+    <catchwords>of
+    
+<pb facs="ltr.028.003"/>    
+    of</catchwords> </p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
