@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.029" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.029</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.029.001"/>
+    <head>No. XXVIII.&#8212;Saturday, August 8, 1789.</head>
+    <head type="sub"><hi rend="italic">Omne querelis <lb/>
+    Impleri.&#8212;Virgil.</hi></head>
+    <p><hi rend="italic">To the</hi> Loiterer. <lb/>
+    Sir,</p>    
+    <p>THERE is nothing, which betrays a little mind so much, as to offer indignities to any creature, which is not able to resent them. To acquaint you, Mr. Loiterer, that I am one of those unfortunate beings, who in spite of their utility and importance, are insulted without the power of defending themselves, will, I know, be sufficient to excite your compassion, and ensure your protection: but in addition to this, I must inform you, that periodical writers have at all times held open an asylum for complaints of this nature; and your predecessor, the World especially, has in a very good-natured and gentleman-like manner undertaken the defence of the injured, but helpless <hi rend="italic">Post</hi> Induced by these <lb/>
+    <catchwords>reasons,
+    
+<pb facs="ltr.029.002"/>   
+    reasons,</catchwords> I have ventured to stand up for the cause of the as much injured fraternity of <hi rend="italic">wigs</hi> and though I have no doubt, but that on the smallest hint, you would have protected them in as good-natured, and gentleman-like a manner, as possible; yet being myself a <hi rend="italic">wig</hi>, it occurred to me that I might perhaps not only engage in this attempt with more zeal and spirit, but have also better information on the subject.</p>
+    <p>As antiquity is freaquently of the highest importance in conciliating the favour of mankind, I have endeavoured to discover at what time we were first introduced into the world, and to trace back our family to the exact period of its birth. But all my researches have hitherto been ineffectual; and, indeed, however amusing speculations of this nature may be, they are, like many other speculations, very useless; for after all our inquiries into the antiquity of <hi rend="italic">wigs</hi>, it must be allowed that the fashion of <hi rend="italic">wearing one's own hair</hi> is much more ancient. And therefore, without saying any thing more on this subject, I shall proceed to relate the benefits which we confer, and the honours to which we are entitled.</p>
+    <p>You must yourself, Mr. Loiterer, be daily sensible how much we conduce to the honour of religion, and preservation of mankind, by conferring dignity on the <hi rend="italic">heads</hi> of the church, and importance on the followers of Galen; who would, I am convinced, frequently find it no easy task to recommend the efficacy of a prescription, unless assisted by our <hi rend="italic">full-bottoms</hi>. But the law, Sir, the law is the line, in which we make the <hi rend="italic">greatest</hi> figure, and possess the most <hi rend="italic">weighty</hi> and <hi rend="italic">extensive</hi> influence; the truth of which is so universally known, that to insist farther on it would be superfluous.</p>
+    <p>In the "golden days of good king Charles," we may be justly considered as at the height of our glory; and the repute, in which we were then held, sufficiently declares our importance: indeed we have ever been favourites at court; for not to mention <lb/>
+    <catchwords>the
+    
+<pb facs="ltr.029.003"/>    
+    the</catchwords> <hi rend="italic">Whig</hi> interest, which has always been considerable, our attachment to the <hi rend="italic">crown</hi> can never admit of a doubt: and I have heard it observed by an ingenious wig of my acquaintance, that there is at this moment a great resemblance between ourselves and courtiers. Like them, we are ready to move at the <hi rend="italic">nod</hi>; like them, we are obliged to vary our appearance according to the caprice of our master; like them, we are dismissed, when worn out with service; and I am sorry to add, we are, no leſs than courtiers, to be <hi rend="italic">bought</hi> and <hi rend="italic">sold</hi>.</p>
+    <p>It was my intention to have here introduced a panegyric on the <hi rend="italic">female</hi> part of our species; but as you, Mr. Loiterer, have given us a kind of promise, that you will dedicate some future paper to the transparent tete,“ I will not take the pen out of so able a hand; but only assure you, that I expect this promised, disquition with the greatest impatience.</p>
+    <p>I could now enter into a discussion of the great superiority which we possess over <hi rend="italic">heads of hair</hi> with respect to convenience, beauty, &amp;c. but it is unnecessary to descend to such minute particulars, as they are so accurately recounted in the bills and advertisements of our makers; to which I refer both yourself and readers; and proceed to acquaint you with the indignities, of which I complain.</p>
+    <p>And in the first place, the ignominious and reproachful nick-names, with which we are branded, are particularly odious: to enumerate which will sufficiently convince you of the justice of this complaint. A <hi rend="italic">cauli-flower</hi>, a <choice><orig><hi rend="italic">chizel</hi></orig><reg>chisel</reg></choice>, a <hi rend="italic">Tyburn top</hi>, a <hi rend="italic">scratch</hi>, a <hi rend="italic">cackson</hi>, and a <hi rend="italic">greasy</hi>, are frequently substituted for the more honourable appellations of a <hi rend="italic">peri-wig</hi>, a <hi rend="italic">bob-wig</hi>, a <hi rend="italic">tye-wig</hi>, and a <hi rend="italic">full-bottom-wig</hi>.</p>
+    <p>The contempt, which is universally bestowed on us is the next article of which I complain: and to exemplify this in a material point; if a description of what the world calls a quiz is to be given; the first qualification towards forming an object of the extremest ridicule is an <hi rend="italic">old wig</hi>: and here, <catchwords><choice><reg>Mr. Loiterer,</reg><orig>Mr.Loit<lb/>
+    erer,
+        
+<pb facs="ltr.029.004"/>
+    erer,</orig></choice></catchwords> I cannot omit this opportunity of vindicating a cruel reflection, which seems to be intimated under the expression of an <hi rend="italic">old wig</hi>, viz. that some of my brethren are always in an advanced state of life; but believe me, Sir, when I vouch on the word of a gentlemen, that there was never yet a <hi rend="italic">wig</hi>, which was not once <hi rend="italic">new</hi>.</p>
+    <p>But of all our grievances, personal insult is the greatest; as when we are kicked through the streets by some wanton boys, or, in order to smoke an old fellow, are rolled into a kennel: which latter service I have myself twice undergone, to the no small detriment of my curls. Besides all which, if it should so happen (as it frequently does) that our owner would get a little drop too much, we are not umcommonly put on with the wrong part before, or even inside out, and are thus exposed as a public spectacle to the humour of the mob. I am afraid, Mr. Loiterer, I have already detained you too long; but it is a just remark, that when we are once entered on the subject of our complaints, we know not where to leave off. Be so kind as to take what I have said into consideration, and believe me, <lb/>
+    Yours sincerely <lb/>
+    A WIG.</p>
+    <p><hi rend="italic">To the</hi> Loiterer.<lb/>
+    Sir,</p>
+    <p></p>
+    
+    
+    <p><hi rend="italic"></hi></p>
+    
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
