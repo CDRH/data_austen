@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.030" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.030</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.030.001"/>
+    <head>No.XXIX.&#8212;Saturday, August 15, 1789.</head>
+    <head type="sub"><hi rend="italic">Virginibus puerisque canto.</hi></head>    <p>NOTHING has so often interrupted the harmony of private families, and set the whole genealogical table of relations in arms against each other, as that unfortunate propensity which the old and the young have ever discovered to differ as much as possible in their opinion on almost every subject that comes in their way. Various in consequence are the disputes, and bitter the altercations which arise from this diversity of opinion, on matters in themselves of small consequence, such as the shortness of allowances, and the length of bills, the propriety of saving money, and the pleasure of spending it. But there is one subject, which above all others affords never-failing matter of contention between fathers, uncles, or guardians, and their sons, nephews or wards, I mean (to use the words of a celebrated dramatic authoress), "<hi rend="italic">The great universal purpose</hi>, MATRIMONY;" on which the above-mentioned personages have adopted ideas so very dissimilar, that to endeavour to reconcile them would be a vain attempt. For nothing is more true, than that the <hi rend="italic">young</hi> have taken it into their heads to imagine that youth and beauty, good temper and good sense, are the best recommendations in a wife; that on this occasion similarity of dispositions should be consulted rather than equality of fortunes, and that mutual affection is a surer basis of conjugal happiness than a hundred thousand pounds. While the <hi rend="italic">old</hi>, on the other hand, have discovered that it is no matter how wide the tempers are separated, provided that the estates join: in order to get possession of a rotten borough, would gladly exchange all the beauties of the person, and all the graces of the mind; and (rather than stand upon trifles) give the four cardinal virtues into the bargain.</p>
+    <p>Between two opinions so warmly urged and so strongly supported, it is not easy to fix any decision; <lb/>
+    <catchwords>but
+    
+<pb facs="ltr.030.002"/>    
+    but</catchwords> I must confess that however, in other respects, I may lean to the side of the young, (well knowing that their experience and coolness must nine times out of ten give them the advantage over their adversaries) yet in this one instance I must revolt to the other party; and shall, in this paper endeavour to prove, that marrying from motives of affection is a very improper and absurd action, injurious to our own happiness as individuals, and detrimental to the intereſts of the community.</p>
+    <p>That it is injurious to our happiness as individuals, will appear self-evident if we reflect but one moment on the many sorrows, cares, and vexations, which are (from their own confession) attendant on people who marry from affection, from which the pursuers of the opposite system are absolutely and entirely free. Who has ever been in the house with a new-married couple who are absurd enough to let their happiness depend on each other, and not, observed what endless doubts, anxieties, and fears, each party is led into by their unnatural, and ill-placed partiality. If the lady looks too pale or too red, too thin or too plump, the husband is immediately under the most cruel alarm for her health. He has a whole list of disorders which he thinks she may have, and what is worse, a whole list of remedies to cure them. While on the other side, the lady (not to be behindhand with him) is in continual apprchension from the falling of horses, and the bursting of guns: most inhumanly insists on tying a silk handkerchief round his neck in a room full of company, and if business should call him ten miles from home, parts from him with as much reluctance as if he were going to the <hi rend="italic">Antipodes</hi>.</p>
+    <p>Now all this is morally impossible to happen to those Wwo marry on what are (properly enough) called prudential motives. For so warm is their indifference, so impassioned their apathy, and so harmonious their disagreement, that nothing which happens to the one can in the least affect the other; and indeed how should it? for their interests like two <lb/>
+    <catchwords>parallel
+    
+<pb facs="ltr.030.003"/>    
+    parallel</catchwords> lines, though they appear close together, yet will never be found to meet. A circumstance which, in all the distresses and misfortunes of this world, must give them greatly the advantage over the others. For in these situations, it is usual enough to hear the former exclaim, "My dear, I feel most for <hi rend="italic">you</hi>; it is your sufferings which afflict me most." Whereas the latter profess to feel, and probably do feel, only for themselves. The superiorty; therefore, which I contend for, is here proved with algebriac accuracy; since by all the rules of arithmetic whatever, it is easier to bear one person's misſortunes than two.</p>
+    <p>Nor will the advantages of prudential marriages stop here, since it is also owing to their prevalence, that we see every day such instances of the sublimest virtues amongst the married of both sexes, especially in the higher ranks of life; (who in this, as in everything else, seem particularly desirous of setting a good example to their inferiors;) nothing being more common than to see husbands losing their fortunes, and wives their reputation, without causing any alteration in the behaviour, or any diminution in the affection of the other. So truly are resignation and fortitude the peculiar chatacteristics of the present age.</p>
+    <p>All this, and much more, may be said against matches of affection, as they concern our private happiness. I shall now consider in what various and important circumstances they may very materially affect the interests of the community.</p>
+    <p>My first and greatest objection to them arises from observing the large families with which those who marry for love are commonly blessed, and the consequent increase of population in a country which cannot already support half its inhabitants. </p> 
+    <p>It must indeed be owned, that the legislature of this kingdom (who seem equally fearful with myself of the misfortune of being too populous) have done all in their power to diminish the number of his majesty's subjects, by passing the <hi rend="italic">Marriage Act</hi>, And their eſſorts have not been altogether without effect; <lb/>
+    <catchwords>yet
+    
+<pb facs="ltr.030.004"/>    
+    yet</catchwords> it may be fairly inferred, that our country is even now much too crowded with inhabitants, both from the immense annual exports of each sex which we find ourselves obliged to make to Botany Bay and other places; and from the very small provision for many of those who are left behind. We have at present officers without pay, and clergymen without livings; lawyers without practice, and statesmen without places. And I can never readily admit those to be friends to their country, who would willingly bring into the world a set of beings, who, when they come to years of discretion, may perhaps have no other alternative than either to starve or be hanged.</p>
+    <p></p>
+    
+    
+    <p><hi rend="italic"></hi></p>
+
+
+
+
+
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
