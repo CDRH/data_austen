@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.033" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.033</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.033.001"/>
+    <head>No. XXXII>&#812;Saturday, Sept. 5, 1789.</head>
+    <head type="sub"><hi rend="italic">What mighty ills have not been done by Woman?</hi> <lb/>
+    OTWAY.</head>
+    <p><hi rend="italic">To the</hi> Author <hi rend="italic">of the</hi> Loiterer. <lb/>
+    Sir,</p>
+    <p>YOU have from the beginning of your work, most generously offered protection to the oppressed, and consolation to the unfortunate; may I hope that to the latter you will also distribute your advice; for indeed the writer of this is most thoroughly in want of all you can bestow: an assertion which you will hardly have the boldness to doubt, when I inform you that a woman and matrimony (at least the thoughts of it) are the causes of my present complaint.</p>
+    <p>Little did I think, Mr. Loiterer, two months ago, that it was in the power of man, I should rather say of woman, to reduce me from the happy state of thoughtless content to the tormenting solitude of deliberating without thought, or thinking without resolution.—But I will endeavour to compose my thoughts and arrange my narrative in due disposition, that you may the more easily comprehend the nature of my case, and prescribe to your patient accordingly:</p>
+    <p>I am a middle aged man, perhaps about 35, or perhaps a little more: an inch they say is a good deal in a man's noſs, but a year or two is nothing in the age of one, blessed with found lungs, and active limbs.</p>
+    <p>I inherited from my father an estate of about 10001. a year; to which having been considered as heir ever since the moment of my birth, I was never suffered to waste my time, injure my health, and load my memory, by learning the vocabulary of dead, or indeed living languages. To confess <lb/>
+    <catchwords>the
+    
+<pb facs="ltr.033.002"/>    
+    the</catchwords> truth, the chief of my erudition was collected from my aunt's Bible, and the most constant objects of my succeeding studies, have been Bartlett's Farriery, or the Racing Calendar. I shot, I fished, I hunted like other young squires. I was rather good-natured than agreeable, moderately temperate, and only extravagant in pointers and horse-flesh.</p>
+    <p>To pleasures so cheap, and amusements so easily obtained as mine, my ſortune, to which I succeeded at 25, has ever been sufficient, and I had as little to complain of as any country gentleman in the kingdom. Indeed how could it be otherwise; my estate was unincumbered, my constitution unhurt, my person <choice><orig>uncontrouled</orig><reg>uncontrolled</reg></choice>; I was rich, healthy, and unmarried.&#8212;I sigh when I look back on such days, and when I reflect that in all probability such days will never return. Tis true my estate and my health are still unhurt, it is likewiſe true that as yet I am unmarried, but how long I may continue so is uncertain; and it is this idea, this continual apprehension of losing my freedom, which disturbs my quiet, and destroys my tranquillity.</p>
+    <p>About six weeks ago I received a letter from a distant relation, which contained a pressing invitation to spend a week or two at his house in Shire. As it was at a time of the year when little is to be done in the sporting way, and as his house was very near <choice><abbr type="editorial">C—</abbr></choice>, which celebrated its races during the approaching week, I accepted the invitation, and stopping only to a fine litter of puppies properly weaned, and to inspect the <hi rend="italic">firing</hi> of my brown mare, I arrived at my cousin's house the day before the races began.</p>
+    <p>Having slept one night on the road, I finished my journey ſo early the next morning, that the ladies of the family were not quite assembled at the breakfast-table. My cousin, however, being a man of the world, and a member of parliament, gave me a most polite reception, praised my cattle, (for I drove my own phaeton) ordered them to be well fed, and taking their master under his own immediate care,<lb/>
+    <catchwords>insisted
+    
+<pb facs="ltr.033.003"/>    
+    insisted</catchwords> that I should taste some refreshment, without waiting for the ladies, "who" (added he with a smile) "are I fancy delayed longer than usual by having called a council to determine on dresses most suitable for to-morrow night."</p>
+    <p>As I had never seen my cousin's daughters, my heart began immediately to beat at the bare mention of a dance: for as I am naturally shy in women's company, I go into it as little as possible, and as to dancing, I know no more of it than the dead. The idea, therefore, of attending women to a ballroom, and of being obliged to dance with them whether I would or no, struck such a panic into me, that I could scarcely swallow a cup of chocolate.</p>
+    <p>I had not much time, however, to reflect on the intricacy of my present embarrassment, before the ladies arrived in good earnest.</p>
+    <p>If fancy had drawn a scene, not altogether agreeable, the present reality did not mend it one jot. My cousin has been a widower near thirty years, indeed his wife died in childbirth; of course the youngest of his two daughters cannot be a chicken. Whatever ravages, however, time and London winters may have made in their faces and persons, are abundantly <hi rend="italic">made up</hi> by London dress and London manners.</p>
+    <p>They came into the room flounce all at once, and as they rushed through the door, one of them contrived to hitch her petticoats over a chair so neatly, that in her hurry to disengage herself (poor creature) she was obliged to <choice><orig>shew</orig><reg>show</reg></choice> her legs (I should have said <choice><orig>ancles</orig><reg>ankles</reg></choice>) as high as the garter. I was: going to blush, only I found she made nothing of it. My cousin now introduced me, and I made one of my very best bows, which lasted twice as long as their <hi rend="italic">bob courtesy</hi>, and I thought drew something like a smile from Miss Betsy, the youngest.</p>
+    <p>The consciousness of my own awkward behavior was such, that I instantly turned down my eyes, and began sipping my tea with such assiduity that I burnt my mouth most woefully, and I believe have <catchwords><choice><reg>persuaded</reg><orig>per<lb/>
+    suaded
+        
+<pb facs="ltr.033.004"/>
+    suaded</orig></choice></catchwords> the company that I had not made a good meal ſor twenty-four hours before.</p>
+    <p>In about five minutes more, I ventured again to lift up my head, and this time I turned my eyes towards Miss <choice><abbr type="editorial">B—</abbr></choice> for the keenness of Miss Eliza's observation was too present to my recollection to hazard meeting it a second time.</p>
+    <p>Miss <choice><abbr type="editorial">B—</abbr></choice> did not seem to have partaken as any share of her sister's shrewish looks, on the contrary, when her eyes (by accident) met mine, she smiled, and simpered, and looked down quite modestly, to be sure the did not blush, but they say that the London ladies put something on their cheeks, which you cannot see blushes through. Nor were her conversation and behaviour less pleasing than her looks, for she inquired most kindly after my health, <sic>seamed</sic> quite sorry that such <hi rend="italic">near</hi> relations had not been sooner acquainted, and expressed a great wish of improving the acquaintance. Such civilities from a fine woman, (for indeed, Mr. Loiterer, she is still a fine woman) could not fail of pleasing me, the more particularly as I had been but little used to the attractions of unreserved, yet delicate freedom.</p>
+    <p>I thought that no tea had ever tasted was so good as that which I now received from Miss Louisa, for so they call her) and I took large, and repeated draughts of admiration, and souchong, 'till the clock struck eleven. My cousin then proposed a walk to me, to take a survey of his late improvements, which to confess the truth, were very considerable, for of all the venerable and valuable oaks which I remembered to have seen there thirty years ago, not one was remaining: they had all long since been conveyed to his majesty's dock-yards, for the good of the nation, and the benefit of their owner. Mr. <choice><abbr type="editorial">B—</abbr></choice>, however, still chose to talk of his timber, and his romantic regard for fine old trees. "Yes," (said he) "My neighbour Spendall would make fine havock. among my woods, he would make them <hi rend="italic">crash</hi>; if he did, Mr. Spendall must be an ingenious gentleman, for I take my oath that my <catchwords><choice><reg>cousin's</reg><orig>cou<lb/>
+    sin's
+        
+<pb facs="ltr.033.005"/>
+    sin's</orig></choice></catchwords> </p>
+
+
+    <p><hi rend="italic"></hi></p>
+
+
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
