@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?oxygen RNGSchema="http://digitalhumanities.unl.edu/resources/schemas/tei/TEIP5.4.0.0/tei_all.rng"  type="xml"?>
+<TEI xml:id="ltr.035" xmlns="http://www.tei-c.org/ns/1.0">
+
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title type="main"></title>
+<author></author>
+<principal>White, Laura Mooneyham</principal>
+<respStmt>
+<resp>Transcription, encoding, proofreading</resp>
+<name xml:id="hb">Borrell, Hannah</name> 
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>
+<date>2026</date>
+</edition>
+</editionStmt>
+<publicationStmt>
+<authority>Henry Thomas Austen</authority>
+<publisher>University of Nebraska-Lincoln</publisher>
+<distributor>
+<name>Center for Digital Research in the Humanities</name>
+</distributor>
+<pubPlace>Lincoln, Nebraska</pubPlace>
+<address>
+<addrLine>University of Nebraska-Lincoln</addrLine>
+<addrLine>Lincoln, NE 68588-4100</addrLine>
+</address>
+    <idno type="project">ltr.035</idno>
+    
+<availability>
+<p>This edition is licensed under a Creative Commons Licence (available at http://creativecommons.org/licenses/by-nc-sa/3.0/). You are free: to copy,
+distribute, display, and perform the work, and to make derivative works under the following conditions: you must attribute the work in the manner
+specified by the licensor; you may not use this work for commercial purposes; if you alter, transform, or build upon this work, you may distribute
+the resulting work only under a license identical to this one. For any reuse or distribution, you must make clear to others the license terms of
+this work. Any of these conditions can be waived if you get permission from the licensor. Your fair use and other rights are in no way affected by
+the above.</p>
+</availability>
+</publicationStmt>
+<notesStmt>
+<note/>
+</notesStmt>
+<sourceDesc>
+<bibl type="print">
+<author></author>
+<title></title>
+<respStmt>
+<resp></resp>
+<name></name>
+</respStmt>
+<pubPlace></pubPlace>
+<publisher></publisher>
+<date></date>
+</bibl>
+<msDesc>
+<msIdentifier>
+<repository></repository>
+<collection></collection>
+<idno type="callnumber"></idno>
+<idno type="box"></idno>
+<idno type="folder"></idno>
+</msIdentifier>
+</msDesc>
+
+</sourceDesc>
+</fileDesc>
+
+<profileDesc>
+<textClass>
+<keywords scheme="lcsh" n="keywords">
+<term/>
+</keywords>
+</textClass>
+
+</profileDesc>
+<revisionDesc>
+<change when="2026-12"><name sameAs="#hb"/> transcribed and encoded</change> 
+    
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+
+
+<div type="sermon">
+
+<!-- transcribe lecture here -->
+    <!-- HELPFUL TIPS!
+    
+    new page: <pb facs="hta.00x.00x"/> replace the x's with the file number and then the page number, should correspond with the file names in the sharepoint JPEG file folder
+    headings: <head>HEADING IV.</head>
+    subheadings: <head type="sub">less aggressive heading</head>
+    linebreak: <lb/> use whenever there is a linebreak, usually common with subheadings or headings on the first page of a lecture
+    paragraphs: <p></p> example: <p>all my awesome text, yippee</p>
+    em dash: &#8212;
+    italicized text: <hi rend="italic"></hi> example: <hi rend="italic">text that is italicized</hi>
+    stupid words that are cut off at the end of a page: 
+    
+    <choice><reg>ascertaining</reg><orig>ascer-
+    
+    <pb facs="hta.00x.00x"/>
+    
+    taining</orig></choice>
+    
+    
+    
+    -->
+
+<pb facs="ltr.035.001"/>
+    <head>No. XXXIV.&#8212;Saturday, Sept. 19, 1789.</head>
+    <head type="sub"><hi rend="italic">Non quivis videt immodulata poemata Iudex.</hi> <lb/>
+    HORACE.</head>
+    <p>NO sooner does a man become eminent in tbe world, than his opinion is of consequence not only to his own immediate connections, but often to the community at large. It is with peculiar satisfaction that I begin to feel symptoms of this in myself. I have lately had so many advertisements of every species sent to me, that was I to consult either my own interest, or that of Mr. Rann my bookseller, I might very soon become a formidable rival to the daily papers. The whole body of wine merchants have both conjunctly, and individually, given me general invitations to spend the evening with them, and have requested me to bring my friend Mr. Philpot in my hand, each being anxious, I suppose, to have a favourable sentence passed on the flavour of his grand panacea. I have letters by me, which declare that my health has been drank in a bumper, with three times three, by every club of tradesmen in the city, who since the publication of my twenty-fourth paper, consider me as their professed friend, and advocate: no less indeed than <hi rend="italic">fifteen</hi> have actually made very handsome offers to accept me as a member; which I have been hitherto able only to decline by observing, that there are no more than <hi rend="italic">six</hi> nights in the week, in which a clergyman can with strict propriety be seen at the tavern. But an arch fellow, president at the <choice><abbr type="editorial">*******</abbr></choice> society, has started an odd sort of <hi rend="italic">ecclesiastical</hi> idea of its being possible to <hi rend="italic">serve</hi> two or more taverns in one evening. In short, such is the satisfaction and approbation, which the public express of my conduct, that I expect my interest will be of considerable consequence at the next general election.</p>
+    <p>But these are all very trifling circumstances, when compared with the effect, which my thirteenth paper <lb/>
+    <catchwords>has
+    
+<pb facs="ltr.035.002"/>    
+    has</catchwords> produced. The freedom, with which I have there spoken on the subject of reviews, has brought me in such a multiplicity of essays, poems, and critical defences, that I am well nigh ruined with the postage; the poets in particular (and I would not too severely scrutinize their motives) forgetting my request, that they would frank their epistles. Was I to pay attention to every one of these gentlemen, the Loiterer would soon become little better than an hospital for incurables. But it makes me exceedingly unhappy to find my friend Dick Distich in the last class. Dick has unfortunately published an epic poem, which during twelve months has been running the gauntlet through the different Reviews. The Reviewers, he tells me, those literary despots as he calls them, have regularly once a month either given him a touch of the gout in his stomach, a fit of the cholic, or a nervous fever. Had they all made their attack at once, he thinks he could have borne up against them with the true fortitude of an author, pronouncing them all a set of ignorant blockheads. Then there would have been an end of the matter at once; and in time it would have blown over, and been forgotten. But now, no sooner has he recovered from one shock, than be is obliged to prepare for and submit to another: each takes him on turn, and giving him a twirl with his finger and thumb, tortures him for a month together upon the point of his pen. One dashes him off on the first of April with half a line in the Monthly Catalogue. In June he is damned with faint praise, and the only exceptionable part of his work quoted as a sample. In July he feels something like a momentary respite, being allowed a sort of negative praise, "not entirely destitute of merit." What sensations must this excite in the breast of a candidate for immortal fame! To me, however, he writes in full confidence of meeting with redress, and already anticipates the charms of a critical, and <hi rend="italic">friendly</hi> inquiry into his merits in the Loiterer. So that I may be fairly said do be drawn into a <hi rend="italic">premunire</hi>; and feel myself <catchwords><choice><reg>exceedingly</reg><orig>ex<lb/>
+    ceedingly
+            
+<pb facs="ltr.035.003"/>
+        ceedingly</orig></choice></catchwords> unhappy, and absolutely at a loss how I shall act, so as at once to preserve the reputation of my paper, and the esteem of my old and valuable friend, whose kind offices have been in some measure coeval with my existence. Twenty times did I sit down, and attempt something like an apology; but in vain: I therefore determined last week (having many other weighty affairs on my hands, particularly an investigation of the transparent tête) to hasten my journey to London, that I might wait on him in person, and in the softest, and gentlest manner inform him, that such criticisms do not come within the extent of my plan.</p>    <p>I shall pass over the account of my journey till some other opportunity, that I may be able the more immediately to introduce my readers to my <hi rend="italic">quondam</hi> companion. Alas! Poor Distich! early smitten with the charms of the Muses, and of one terrestrial beauty, rich only in the bounties of Nature! Such imprudent and unwarrantable attachments producing their wonted effect on the mercantile mind of a rich, and industrious father, were the causes of his being cut off with a shilling at that particular period, when he could boast of the <hi rend="italic">jus trium liberorum</hi>; and he has been endeavouring ever since with difficulty to support himself and his family by various expedients; in the number of which I am sorry to add, that an unhappy and unsuccessful attachment to the Muses still forms a considerable share.</p>
+    <p>It was not till I had mounted the third pair of stairs, that I was informed the door of Mr. Distich's lodgings was on the next landing place; where, after one more effort, I arrived safe, and stopping to take little breath, had time to meditate with a heavy heart on the very elevated situation of, my friend. Before I knocked at the door, I had an opportunity of observing that some minister of darkness had marked the lintel with a number of portentous parallel lines, which whether <hi rend="italic">creta an carbone notanda</hi>. I must leave my classical readers to determine. No sooner had I knocked, than Mrs. Distich very <catchwords><choice><reg>circumspectly</reg><orig>cir<lb/>
+    cumspectly
+
+<pb facs="ltr.035.004"/>
+    cumspectly</orig></choice></catchwords> </p>
+    
+    
+    
+    
+    <p><hi rend="italic"></hi></p>
+    
+    
+    
+</div>
+</body>
+</text>
+</TEI>
+
+
